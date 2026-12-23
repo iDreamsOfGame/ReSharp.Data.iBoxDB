@@ -6,6 +6,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 
 
+## [3.1.0] - 2026-12-23
+
+### Changed
+
+- Upgrade iBoxDB version to 4.2.0.
+
+
+
 ## [3.0.0] - 2026-05-12
 
 ### Changed

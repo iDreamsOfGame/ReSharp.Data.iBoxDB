@@ -8,6 +8,6 @@
 	<Version>3.0.0</Version>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="iBoxDB" Version="4.1.0" />
+    <PackageReference Include="iBoxDB" Version="4.2.0" />
   </ItemGroup>
 </Project>
