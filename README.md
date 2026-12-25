@@ -1,6 +1,6 @@
 # ReSharp.Data.iBoxDB
 [![License](https://img.shields.io/github/license/iDreamsOfGame/ReSharp.Data.iBoxDB)](https://github.com/iDreamsOfGame/ReSharp.Data.iBoxDB/blob/master/LICENSE)
-[![Version](https://img.shields.io/badge/version-3.1.0-blue.svg)](https://github.com/iDreamsOfGame/ReSharp.Data.iBoxDB/tags)
+[![Version](https://img.shields.io/badge/version-3.1.1-blue.svg)](https://github.com/iDreamsOfGame/ReSharp.Data.iBoxDB/tags)
 
 A lightweight data access adapter for [iBoxDB](https://www.iboxdb.com/) — a fast, transactional, table-style document NoSQL application database. It makes working with iBoxDB in Unity and .NET projects easy through a clean, object-oriented API.
 
